@@ -1,4 +1,4 @@
-# cybersecurity-Portfolio
+# Cybersecurity-Portfolio
 Welcome to my cybersecurity portfolio
 I am an Information and Commuication Engineering student passionate about cybersecurity. This repository documents my journey as I develop practical skills through hands-on labs, certifications, and security projects.
 # # Learning Platforms
